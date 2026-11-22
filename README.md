@@ -37,7 +37,6 @@ I’m interested in engineering solutions that:
 * Solve specific customer problems
 * Integrate with existing systems
 * Scale with business needs
-* 
 > **Real problems. Smart solutions. Real impact.**
 
 ---
