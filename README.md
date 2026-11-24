@@ -22,8 +22,6 @@ I’m currently focusing on building applications that combine:
 * AI-powered SaaS applications
 * AI automation
 
----
-
 ## 🎯 Forward Deployed Engineering
 
 I’m developing toward **Forward Deployed Engineering**, focusing on bridging technology and real-world business problems.
