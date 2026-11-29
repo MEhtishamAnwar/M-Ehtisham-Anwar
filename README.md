@@ -14,7 +14,7 @@
 
 ## 🤖 AI & SaaS Focus
 
-I’m currently focusing on building applications that combine:
+I’m currently focusing on building applications that combine
 
 **Software Engineering + AI + SaaS + Automation**
 
